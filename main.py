@@ -13,7 +13,7 @@ LINE = (
 
 
 def main() -> None:
-    # Revised guard: a single sentence of at most 20 words.
+    # Guard after re-reading the rules: one sentence, at most 20 words.
     assert LINE.count(".") == 1 and len(LINE.split()) <= 20
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
