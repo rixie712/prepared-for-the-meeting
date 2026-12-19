@@ -1,4 +1,4 @@
-"""Missed-meeting excuse entry, first draft after team review.
+"""Missed-meeting excuse entry, revised after team review.
 
 The joke is preparation eating the event itself: a spoken, believable
 sentence a real employee could say to a boss, inside 20 words.
